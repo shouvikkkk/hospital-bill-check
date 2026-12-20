@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hospital-bill-check"
+version = "0.1.0"
+description = "Check an itemised hospital bill for errors and estimate insurance cuts, offline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+hospital-bill-check = "hospital_bill_check.cli:main"
+
+[tool.setuptools]
+packages = ["hospital_bill_check"]
